@@ -1,6 +1,6 @@
 # NHS GLP-1 Receptor Agonist Market Analysis
 
-Analysis of NHS prescribing data examining the competitive dynamics between Semaglutide (Ozempic/Wegovy) and Tirzepatide (Mounjaro) - two GLP-1 medications transforming diabetes treatment.
+Analysis of NHS prescribing data examining the competitive dynamics between Semaglutide (Ozempic/Wegovy) and Tirzepatide (Mounjaro) following their market entry in 2018 and 2022 respectively.
 
 ## Research Question
 
@@ -9,34 +9,31 @@ How has Tirzepatide's market entry affected the established GLP-1 landscape, and
 ## Key Findings
 
 ### Market Dominance
-- **Semaglutide remains market leader** with 216,607 patients (42.2% of GLP-1 market)
-- **Tirzepatide captured 36.6% market share** (188,065 patients) in just 2 years since launch
-- Together they control **79% of the entire GLP-1 market** (513,785 total patients)
-- Older drugs (Dulaglutide, Liraglutide, Exenatide) declining to minority share
+- **Semaglutide remains market leader** with 216,607 patients (42% of GLP-1 market)
+- **Tirzepatide captured 36.6% market share** (188,065 patients) within 2 years of launch
+- Together they control **79% of the entire GLP-1 market**
 
 ### Growth Dynamics
-- **Tirzepatide explosive growth:** +8,288% year-over-year (2,242 → 188,065 patients)
-- **Semaglutide still growing:** +17.1% year-over-year (184,934 → 216,607 patients)
-- Market expanding, not cannibalizing - both drugs growing simultaneously
+- **Tirzepatide explosive growth:** 8,288% year-over-year (2,242 → 188,065 patients)
+- **Semaglutide steady growth:** 17.1% year-over-year (184,934 → 216,607 patients)
 
 ### NHS Budget Impact
-- **Combined 2024/25 spend: £264.4 million** on just these two drugs
-- Semaglutide: £145.9M (£674 per patient annually)
-- Tirzepatide: £118.5M (£630 per patient annually)
-- **Tirzepatide is £44 cheaper per patient** - explaining rapid NHS adoption despite being newer
-
-### Projection
-At current growth rates, Tirzepatide will likely overtake Semaglutide as market leader by 2025/26 or 2026/27.
+- **Combined 2024/25 spend: £264.4M** on these two drugs
+- Semaglutide: £145.9M (£673.53 per patient)
+- Tirzepatide: £118.5M (£630.13 per patient)
+- **£43.40 cost differential per patient**
 
 ## Data Source
 
 NHS Business Services Authority - [Prescribing for Diabetes – England – 2015/16 to 2024/25](https://www.nhsbsa.nhs.uk/statistical-collections/prescribing-diabetes-england)
 
+**Coverage:** Primary care prescriptions in England (excludes secondary care, prisons, and private prescriptions)
+
 ## Technologies Used
 
-- **Python 3.12**
-- **pandas** - Data manipulation
-- **matplotlib** - Visualization
+- **Python 3.x**
+- **pandas** - Data manipulation and analysis
+- **matplotlib** - Data visualization
 - **Jupyter Notebook** - Analysis environment
 
 ## Project Structure
@@ -49,7 +46,7 @@ glp1-analysis/
 └── README.md
 ```
 
-## Installation
+## Installation & Usage
 ```bash
 # Clone repository
 git clone https://github.com/laurajane-projects/glp1-analysis.git
@@ -57,42 +54,21 @@ cd glp1-analysis
 
 # Install dependencies
 pip install -r requirements.txt
+
+# Download data from NHS BSA (link above)
+# Place PfD_2024_2025_treatment_type_v001.xlsx in data/raw/
+
+# Open and run notebook
+jupyter notebook glp1_analysis.ipynb
 ```
 
-## Usage
+## Limitations
 
-1. Download NHS Prescribing for Diabetes data from [NHS BSA website](https://www.nhsbsa.nhs.uk/statistical-collections/prescribing-diabetes-england)
-2. Place `PfD_2024_2025_treatment_type_v001.xlsx` in `data/raw/` directory
-3. Open and run `glp1_analysis.ipynb`
-
-## Key Insights for Stakeholders
-
-**For NHS:**
-- Tirzepatide's lower per-patient cost offers potential savings
-- If all Semaglutide patients switched to Tirzepatide: ~£9.5M annual savings
-- Rapid growth suggests strong clinical preference
-
-**For Pharmaceutical Industry:**
-- GLP-1 market consolidating around two dominant players
-- Total addressable market expanding (not zero-sum competition)
-- Tirzepatide's success demonstrates advantage of later market entry with competitive pricing
-
-**For Healthcare Policy:**
-- £264M annual spend on two drugs highlights budget pressure
-- Market dynamics favor newer, cheaper alternatives
-- Prescribing patterns suggest clinical confidence in both drugs
+This analysis examines prescribing patterns and costs but cannot assess clinical effectiveness or patient outcomes. Cost per patient figures reflect spending patterns but should not be interpreted as evidence of comparative clinical or cost-effectiveness.
 
 ## Author
 
-**LJ** 
-
-
-
-[GitHub Profile](https://github.com/laurajane-projects)
-
-## License
-
-MIT License - see LICENSE file for details
+[Laura Jane] https://github.com/laurajane-projects
 
 ## Acknowledgments
 
